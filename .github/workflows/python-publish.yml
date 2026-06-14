@@ -66,5 +66,4 @@ jobs:
         if: |
           (github.event_name == 'release' && github.event.action == 'released') ||
           (github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'release')
-        run: |
-          uv publish --trusted-publishing always
+        uses: pypa/gh-action-pypi-publish@v1.14.0
